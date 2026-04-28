@@ -1,0 +1,21 @@
+{
+  "lambdatest_auth": {
+    "username": "${LT_USERNAME}",
+    "access_key": "${LT_ACCESS_KEY}"
+  },
+  "browsers": [
+    {
+      "browser": "Chrome",
+      "platform": "Windows 10",
+      "versions": ["latest"]
+    }
+  ],
+  "run_settings": {
+    "cypress_config_file": "cypress.config.js",
+    "parallels": 2,
+    "specs": [
+      "cypress/e2e/iphone.cy.js",
+      "cypress/e2e/galaxy.cy.js"
+    ]
+  }
+}
